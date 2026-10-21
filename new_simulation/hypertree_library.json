@@ -1,0 +1,5785 @@
+{
+ "version": 1,
+ "entries": [
+  {
+   "id": "d2_n6_001",
+   "n": 6,
+   "d": 2,
+   "label": "anneal best",
+   "tags": [
+    "anneal"
+   ],
+   "sources": [
+    "tableau_anneal 2026-10-21"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     3,
+     5
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     1,
+     2,
+     5
+    ],
+    [
+     1,
+     3,
+     4
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     4,
+     5
+    ]
+   ],
+   "summary": {
+    "avg_path": 10.0,
+    "max_path": 10,
+    "min_path": 10,
+    "max_possible": 10,
+    "path_hist": {
+     "10": 10
+    },
+    "torsion": 2,
+    "ridge_degree_hist": {
+     "2": 15
+    },
+    "vertex_degrees": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "face_usage_hist": {
+     "10": 10
+    },
+    "hamiltonian_fraction": 1.0,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 5,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 1,
+      "max_degree": 2,
+      "shape": "C5"
+     },
+     {
+      "vertex": 1,
+      "edges": 5,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 1,
+      "max_degree": 2,
+      "shape": "C5"
+     },
+     {
+      "vertex": 2,
+      "edges": 5,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 1,
+      "max_degree": 2,
+      "shape": "C5"
+     },
+     {
+      "vertex": 3,
+      "edges": 5,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 1,
+      "max_degree": 2,
+      "shape": "C5"
+     },
+     {
+      "vertex": 4,
+      "edges": 5,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 1,
+      "max_degree": 2,
+      "shape": "C5"
+     },
+     {
+      "vertex": 5,
+      "edges": 5,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 1,
+      "max_degree": 2,
+      "shape": "C5"
+     }
+    ],
+    "link_types": {
+     "C5": 6
+    }
+   },
+   "invariant_key": "[6, 2, 2, {\"10\": 10}, {\"2\": 15}, [5, 5, 5, 5, 5, 5], {\"C5\": 6}]"
+  },
+  {
+   "id": "d2_n7_001",
+   "n": 7,
+   "d": 2,
+   "label": "anneal best",
+   "tags": [
+    "anneal"
+   ],
+   "sources": [
+    "tableau_anneal 2026-10-21"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     0,
+     3,
+     5
+    ],
+    [
+     0,
+     4,
+     6
+    ],
+    [
+     0,
+     5,
+     6
+    ],
+    [
+     1,
+     2,
+     5
+    ],
+    [
+     1,
+     3,
+     6
+    ],
+    [
+     1,
+     4,
+     5
+    ],
+    [
+     1,
+     4,
+     6
+    ],
+    [
+     2,
+     3,
+     5
+    ],
+    [
+     2,
+     3,
+     6
+    ],
+    [
+     2,
+     4,
+     6
+    ],
+    [
+     4,
+     5,
+     6
+    ]
+   ],
+   "summary": {
+    "avg_path": 12.05,
+    "max_path": 15,
+    "min_path": 3,
+    "max_possible": 15,
+    "path_hist": {
+     "3": 3,
+     "5": 1,
+     "14": 13,
+     "15": 3
+    },
+    "torsion": 2,
+    "ridge_degree_hist": {
+     "1": 1,
+     "2": 17,
+     "3": 2,
+     "4": 1
+    },
+    "vertex_degrees": [
+     7,
+     6,
+     6,
+     6,
+     7,
+     6,
+     7
+    ],
+    "face_usage_hist": {
+     "4": 1,
+     "16": 6,
+     "17": 5,
+     "18": 1,
+     "19": 2
+    },
+    "hamiltonian_fraction": 0.15,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 7,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 1,
+      "edges": 6,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 1,
+      "max_degree": 2,
+      "shape": "C6"
+     },
+     {
+      "vertex": 2,
+      "edges": 6,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 1,
+      "max_degree": 2,
+      "shape": "C6"
+     },
+     {
+      "vertex": 3,
+      "edges": 6,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 1,
+      "max_degree": 3,
+      "shape": "B1L1"
+     },
+     {
+      "vertex": 4,
+      "edges": 7,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 4,
+      "shape": "B2L1"
+     },
+     {
+      "vertex": 5,
+      "edges": 6,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 1,
+      "max_degree": 2,
+      "shape": "C6"
+     },
+     {
+      "vertex": 6,
+      "edges": 7,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 4,
+      "shape": "B2"
+     }
+    ],
+    "link_types": {
+     "C6": 3,
+     "B2": 2,
+     "B1L1": 1,
+     "B2L1": 1
+    }
+   },
+   "invariant_key": "[7, 2, 2, {\"3\": 3, \"5\": 1, \"14\": 13, \"15\": 3}, {\"1\": 1, \"2\": 17, \"3\": 2, \"4\": 1}, [6, 6, 6, 6, 7, 7, 7], {\"B1L1\": 1, \"B2\": 2, \"B2L1\": 1, \"C6\": 3}]"
+  },
+  {
+   "id": "d2_n8_001",
+   "n": 8,
+   "d": 2,
+   "label": "anneal best",
+   "tags": [
+    "anneal"
+   ],
+   "sources": [
+    "tableau_anneal 2026-10-21"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     1,
+     7
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     2,
+     6
+    ],
+    [
+     0,
+     2,
+     7
+    ],
+    [
+     0,
+     3,
+     5
+    ],
+    [
+     0,
+     3,
+     6
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     3,
+     6
+    ],
+    [
+     1,
+     4,
+     7
+    ],
+    [
+     1,
+     5,
+     6
+    ],
+    [
+     1,
+     6,
+     7
+    ],
+    [
+     2,
+     5,
+     6
+    ],
+    [
+     2,
+     5,
+     7
+    ],
+    [
+     3,
+     4,
+     6
+    ],
+    [
+     3,
+     4,
+     7
+    ],
+    [
+     3,
+     5,
+     7
+    ],
+    [
+     4,
+     5,
+     6
+    ]
+   ],
+   "summary": {
+    "avg_path": 18.857142857142858,
+    "max_path": 21,
+    "min_path": 3,
+    "max_possible": 21,
+    "path_hist": {
+     "3": 1,
+     "5": 1,
+     "7": 1,
+     "20": 27,
+     "21": 5
+    },
+    "torsion": 3,
+    "ridge_degree_hist": {
+     "1": 1,
+     "2": 20,
+     "3": 6,
+     "4": 1
+    },
+    "vertex_degrees": [
+     9,
+     8,
+     8,
+     8,
+     7,
+     8,
+     8,
+     7
+    ],
+    "face_usage_hist": {
+     "5": 1,
+     "32": 13,
+     "33": 2,
+     "34": 2,
+     "35": 3
+    },
+    "hamiltonian_fraction": 0.14285714285714285,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 9,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 4,
+      "shape": "B3"
+     },
+     {
+      "vertex": 1,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 2,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 4,
+      "shape": "B2"
+     },
+     {
+      "vertex": 3,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 4,
+      "edges": 7,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 1,
+      "max_degree": 2,
+      "shape": "C7"
+     },
+     {
+      "vertex": 5,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 6,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2L1"
+     },
+     {
+      "vertex": 7,
+      "edges": 7,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 1,
+      "max_degree": 3,
+      "shape": "B1L1"
+     }
+    ],
+    "link_types": {
+     "B2": 4,
+     "B3": 1,
+     "C7": 1,
+     "B2L1": 1,
+     "B1L1": 1
+    }
+   },
+   "invariant_key": "[8, 2, 3, {\"3\": 1, \"5\": 1, \"7\": 1, \"20\": 27, \"21\": 5}, {\"1\": 1, \"2\": 20, \"3\": 6, \"4\": 1}, [7, 7, 8, 8, 8, 8, 8, 9], {\"B1L1\": 1, \"B2\": 4, \"B2L1\": 1, \"B3\": 1, \"C7\": 1}]"
+  },
+  {
+   "id": "d2_n9_001",
+   "n": 9,
+   "d": 2,
+   "label": "anneal best",
+   "tags": [
+    "anneal"
+   ],
+   "sources": [
+    "tableau_anneal 2026-10-21"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     1,
+     6
+    ],
+    [
+     0,
+     1,
+     7
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     2,
+     8
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     0,
+     3,
+     5
+    ],
+    [
+     0,
+     3,
+     8
+    ],
+    [
+     0,
+     5,
+     6
+    ],
+    [
+     0,
+     7,
+     8
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     2,
+     8
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     1,
+     3,
+     8
+    ],
+    [
+     1,
+     5,
+     7
+    ],
+    [
+     1,
+     6,
+     7
+    ],
+    [
+     2,
+     3,
+     7
+    ],
+    [
+     2,
+     4,
+     6
+    ],
+    [
+     2,
+     5,
+     6
+    ],
+    [
+     2,
+     5,
+     7
+    ],
+    [
+     2,
+     5,
+     8
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     4,
+     7
+    ],
+    [
+     3,
+     6,
+     7
+    ],
+    [
+     3,
+     6,
+     8
+    ],
+    [
+     4,
+     5,
+     8
+    ],
+    [
+     4,
+     6,
+     8
+    ],
+    [
+     4,
+     7,
+     8
+    ]
+   ],
+   "summary": {
+    "avg_path": 26.25,
+    "max_path": 28,
+    "min_path": 3,
+    "max_possible": 28,
+    "path_hist": {
+     "3": 3,
+     "5": 1,
+     "28": 52
+    },
+    "torsion": 5,
+    "ridge_degree_hist": {
+     "2": 25,
+     "3": 10,
+     "4": 1
+    },
+    "vertex_degrees": [
+     10,
+     9,
+     9,
+     11,
+     9,
+     9,
+     8,
+     9,
+     10
+    ],
+    "face_usage_hist": {
+     "52": 17,
+     "53": 8,
+     "54": 3
+    },
+    "hamiltonian_fraction": 0.9285714285714286,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 10,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 4,
+      "shape": "B3"
+     },
+     {
+      "vertex": 1,
+      "edges": 9,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 2,
+      "edges": 9,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 3,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 4,
+      "shape": "B4"
+     },
+     {
+      "vertex": 4,
+      "edges": 9,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 5,
+      "edges": 9,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 6,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 1,
+      "max_degree": 2,
+      "shape": "C8"
+     },
+     {
+      "vertex": 7,
+      "edges": 9,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 8,
+      "edges": 10,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     }
+    ],
+    "link_types": {
+     "B2": 5,
+     "B3": 2,
+     "B4": 1,
+     "C8": 1
+    }
+   },
+   "invariant_key": "[9, 2, 5, {\"3\": 3, \"5\": 1, \"28\": 52}, {\"2\": 25, \"3\": 10, \"4\": 1}, [8, 9, 9, 9, 9, 9, 10, 10, 11], {\"B2\": 5, \"B3\": 2, \"B4\": 1, \"C8\": 1}]"
+  },
+  {
+   "id": "d2_n10_001",
+   "n": 10,
+   "d": 2,
+   "label": "anneal best",
+   "tags": [
+    "anneal"
+   ],
+   "sources": [
+    "tableau_anneal 2026-10-21"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     2,
+     6
+    ],
+    [
+     0,
+     2,
+     7
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     0,
+     3,
+     8
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     0,
+     5,
+     6
+    ],
+    [
+     0,
+     5,
+     7
+    ],
+    [
+     0,
+     5,
+     9
+    ],
+    [
+     0,
+     8,
+     9
+    ],
+    [
+     1,
+     2,
+     5
+    ],
+    [
+     1,
+     2,
+     8
+    ],
+    [
+     1,
+     3,
+     9
+    ],
+    [
+     1,
+     4,
+     6
+    ],
+    [
+     1,
+     4,
+     8
+    ],
+    [
+     1,
+     5,
+     6
+    ],
+    [
+     1,
+     5,
+     7
+    ],
+    [
+     1,
+     7,
+     9
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     3,
+     5
+    ],
+    [
+     2,
+     3,
+     6
+    ],
+    [
+     2,
+     3,
+     8
+    ],
+    [
+     2,
+     4,
+     9
+    ],
+    [
+     2,
+     5,
+     9
+    ],
+    [
+     2,
+     7,
+     8
+    ],
+    [
+     2,
+     7,
+     9
+    ],
+    [
+     3,
+     4,
+     7
+    ],
+    [
+     3,
+     5,
+     7
+    ],
+    [
+     3,
+     6,
+     9
+    ],
+    [
+     4,
+     5,
+     8
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     4,
+     8,
+     9
+    ],
+    [
+     5,
+     6,
+     8
+    ],
+    [
+     6,
+     7,
+     8
+    ],
+    [
+     6,
+     8,
+     9
+    ]
+   ],
+   "summary": {
+    "avg_path": 36.0,
+    "max_path": 36,
+    "min_path": 36,
+    "max_possible": 36,
+    "path_hist": {
+     "36": 84
+    },
+    "torsion": 7,
+    "ridge_degree_hist": {
+     "2": 29,
+     "3": 14,
+     "4": 2
+    },
+    "vertex_degrees": [
+     11,
+     10,
+     13,
+     11,
+     10,
+     12,
+     10,
+     10,
+     11,
+     10
+    ],
+    "face_usage_hist": {
+     "84": 36
+    },
+    "hamiltonian_fraction": 1.0,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 4,
+      "shape": "B3"
+     },
+     {
+      "vertex": 1,
+      "edges": 10,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 2,
+      "edges": 13,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 4,
+      "shape": "B5"
+     },
+     {
+      "vertex": 3,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 4,
+      "shape": "B3"
+     },
+     {
+      "vertex": 4,
+      "edges": 10,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 5,
+      "edges": 12,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 4,
+      "shape": "B4"
+     },
+     {
+      "vertex": 6,
+      "edges": 10,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 7,
+      "edges": 10,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 8,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     },
+     {
+      "vertex": 9,
+      "edges": 10,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     }
+    ],
+    "link_types": {
+     "B2": 5,
+     "B3": 3,
+     "B5": 1,
+     "B4": 1
+    }
+   },
+   "invariant_key": "[10, 2, 7, {\"36\": 84}, {\"2\": 29, \"3\": 14, \"4\": 2}, [10, 10, 10, 10, 10, 11, 11, 11, 12, 13], {\"B2\": 5, \"B3\": 3, \"B4\": 1, \"B5\": 1}]"
+  },
+  {
+   "id": "d2_n11_001",
+   "n": 11,
+   "d": 2,
+   "label": "anneal best",
+   "tags": [
+    "anneal"
+   ],
+   "sources": [
+    "tableau_anneal 2026-10-21"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     2,
+     9
+    ],
+    [
+     0,
+     3,
+     9
+    ],
+    [
+     0,
+     3,
+     10
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     0,
+     4,
+     9
+    ],
+    [
+     0,
+     5,
+     7
+    ],
+    [
+     0,
+     6,
+     7
+    ],
+    [
+     0,
+     6,
+     10
+    ],
+    [
+     0,
+     7,
+     8
+    ],
+    [
+     0,
+     8,
+     10
+    ],
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     2,
+     8
+    ],
+    [
+     1,
+     2,
+     10
+    ],
+    [
+     1,
+     3,
+     7
+    ],
+    [
+     1,
+     4,
+     7
+    ],
+    [
+     1,
+     4,
+     10
+    ],
+    [
+     1,
+     5,
+     6
+    ],
+    [
+     1,
+     7,
+     9
+    ],
+    [
+     1,
+     8,
+     9
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     3,
+     8
+    ],
+    [
+     2,
+     3,
+     10
+    ],
+    [
+     2,
+     4,
+     6
+    ],
+    [
+     2,
+     5,
+     7
+    ],
+    [
+     2,
+     5,
+     9
+    ],
+    [
+     2,
+     6,
+     7
+    ],
+    [
+     2,
+     7,
+     10
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     5,
+     7
+    ],
+    [
+     3,
+     5,
+     10
+    ],
+    [
+     3,
+     6,
+     8
+    ],
+    [
+     3,
+     6,
+     9
+    ],
+    [
+     4,
+     5,
+     8
+    ],
+    [
+     4,
+     6,
+     10
+    ],
+    [
+     4,
+     7,
+     8
+    ],
+    [
+     4,
+     8,
+     9
+    ],
+    [
+     5,
+     6,
+     8
+    ],
+    [
+     5,
+     6,
+     10
+    ],
+    [
+     5,
+     9,
+     10
+    ],
+    [
+     6,
+     7,
+     9
+    ],
+    [
+     7,
+     9,
+     10
+    ],
+    [
+     8,
+     9,
+     10
+    ]
+   ],
+   "summary": {
+    "avg_path": 45.0,
+    "max_path": 45,
+    "min_path": 45,
+    "max_possible": 45,
+    "path_hist": {
+     "45": 120
+    },
+    "torsion": 13,
+    "ridge_degree_hist": {
+     "2": 31,
+     "3": 23,
+     "4": 1
+    },
+    "vertex_degrees": [
+     13,
+     12,
+     13,
+     12,
+     11,
+     13,
+     12,
+     13,
+     11,
+     12,
+     13
+    ],
+    "face_usage_hist": {
+     "120": 45
+    },
+    "hamiltonian_fraction": 1.0,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 13,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 1,
+      "edges": 12,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 4,
+      "shape": "B3"
+     },
+     {
+      "vertex": 2,
+      "edges": 13,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 4,
+      "shape": "B4"
+     },
+     {
+      "vertex": 3,
+      "edges": 12,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     },
+     {
+      "vertex": 4,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 5,
+      "edges": 13,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 6,
+      "edges": 12,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     },
+     {
+      "vertex": 7,
+      "edges": 13,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 8,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 9,
+      "edges": 12,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     },
+     {
+      "vertex": 10,
+      "edges": 13,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     }
+    ],
+    "link_types": {
+     "B4": 5,
+     "B3": 4,
+     "B2": 2
+    }
+   },
+   "invariant_key": "[11, 2, 13, {\"45\": 120}, {\"2\": 31, \"3\": 23, \"4\": 1}, [11, 11, 12, 12, 12, 12, 13, 13, 13, 13, 13], {\"B2\": 2, \"B3\": 4, \"B4\": 5}]"
+  },
+  {
+   "id": "d2_n12_001",
+   "n": 12,
+   "d": 2,
+   "label": "anneal best",
+   "tags": [
+    "anneal"
+   ],
+   "sources": [
+    "tableau_anneal 2026-10-21"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     9
+    ],
+    [
+     0,
+     2,
+     8
+    ],
+    [
+     0,
+     3,
+     5
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     0,
+     4,
+     6
+    ],
+    [
+     0,
+     4,
+     11
+    ],
+    [
+     0,
+     6,
+     10
+    ],
+    [
+     0,
+     7,
+     8
+    ],
+    [
+     0,
+     7,
+     11
+    ],
+    [
+     0,
+     9,
+     10
+    ],
+    [
+     0,
+     9,
+     11
+    ],
+    [
+     1,
+     2,
+     5
+    ],
+    [
+     1,
+     2,
+     7
+    ],
+    [
+     1,
+     3,
+     11
+    ],
+    [
+     1,
+     4,
+     8
+    ],
+    [
+     1,
+     4,
+     11
+    ],
+    [
+     1,
+     5,
+     6
+    ],
+    [
+     1,
+     5,
+     11
+    ],
+    [
+     1,
+     6,
+     8
+    ],
+    [
+     1,
+     6,
+     10
+    ],
+    [
+     1,
+     7,
+     10
+    ],
+    [
+     1,
+     8,
+     9
+    ],
+    [
+     2,
+     3,
+     9
+    ],
+    [
+     2,
+     3,
+     11
+    ],
+    [
+     2,
+     4,
+     8
+    ],
+    [
+     2,
+     4,
+     11
+    ],
+    [
+     2,
+     5,
+     8
+    ],
+    [
+     2,
+     5,
+     9
+    ],
+    [
+     2,
+     5,
+     10
+    ],
+    [
+     2,
+     6,
+     7
+    ],
+    [
+     2,
+     6,
+     10
+    ],
+    [
+     3,
+     4,
+     7
+    ],
+    [
+     3,
+     4,
+     9
+    ],
+    [
+     3,
+     5,
+     6
+    ],
+    [
+     3,
+     5,
+     8
+    ],
+    [
+     3,
+     6,
+     11
+    ],
+    [
+     3,
+     7,
+     8
+    ],
+    [
+     3,
+     8,
+     10
+    ],
+    [
+     3,
+     9,
+     10
+    ],
+    [
+     4,
+     5,
+     10
+    ],
+    [
+     4,
+     6,
+     9
+    ],
+    [
+     4,
+     7,
+     10
+    ],
+    [
+     4,
+     8,
+     10
+    ],
+    [
+     5,
+     6,
+     9
+    ],
+    [
+     5,
+     7,
+     9
+    ],
+    [
+     5,
+     7,
+     11
+    ],
+    [
+     6,
+     7,
+     8
+    ],
+    [
+     6,
+     9,
+     11
+    ],
+    [
+     6,
+     10,
+     11
+    ],
+    [
+     7,
+     9,
+     10
+    ],
+    [
+     7,
+     10,
+     11
+    ],
+    [
+     8,
+     9,
+     11
+    ],
+    [
+     8,
+     10,
+     11
+    ]
+   ],
+   "summary": {
+    "avg_path": 55.0,
+    "max_path": 55,
+    "min_path": 55,
+    "max_possible": 55,
+    "path_hist": {
+     "55": 165
+    },
+    "torsion": 19,
+    "ridge_degree_hist": {
+     "2": 36,
+     "3": 27,
+     "4": 3
+    },
+    "vertex_degrees": [
+     13,
+     14,
+     13,
+     13,
+     13,
+     14,
+     14,
+     13,
+     14,
+     14,
+     15,
+     15
+    ],
+    "face_usage_hist": {
+     "165": 55
+    },
+    "hamiltonian_fraction": 1.0,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 13,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     },
+     {
+      "vertex": 1,
+      "edges": 14,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 2,
+      "edges": 13,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 4,
+      "shape": "B3"
+     },
+     {
+      "vertex": 3,
+      "edges": 13,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     },
+     {
+      "vertex": 4,
+      "edges": 13,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     },
+     {
+      "vertex": 5,
+      "edges": 14,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 4,
+      "shape": "B4"
+     },
+     {
+      "vertex": 6,
+      "edges": 14,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 4,
+      "shape": "B4"
+     },
+     {
+      "vertex": 7,
+      "edges": 13,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 4,
+      "shape": "B3"
+     },
+     {
+      "vertex": 8,
+      "edges": 14,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 9,
+      "edges": 14,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 10,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 4,
+      "shape": "B5"
+     },
+     {
+      "vertex": 11,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 3,
+      "shape": "B5"
+     }
+    ],
+    "link_types": {
+     "B3": 5,
+     "B4": 5,
+     "B5": 2
+    }
+   },
+   "invariant_key": "[12, 2, 19, {\"55\": 165}, {\"2\": 36, \"3\": 27, \"4\": 3}, [13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 15, 15], {\"B3\": 5, \"B4\": 5, \"B5\": 2}]"
+  },
+  {
+   "id": "d2_n13_001",
+   "n": 13,
+   "d": 2,
+   "label": "anneal best",
+   "tags": [
+    "anneal"
+   ],
+   "sources": [
+    "tableau_anneal 2026-10-21"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     9
+    ],
+    [
+     0,
+     2,
+     10
+    ],
+    [
+     0,
+     2,
+     11
+    ],
+    [
+     0,
+     3,
+     5
+    ],
+    [
+     0,
+     3,
+     6
+    ],
+    [
+     0,
+     3,
+     12
+    ],
+    [
+     0,
+     4,
+     6
+    ],
+    [
+     0,
+     4,
+     9
+    ],
+    [
+     0,
+     5,
+     7
+    ],
+    [
+     0,
+     5,
+     8
+    ],
+    [
+     0,
+     6,
+     11
+    ],
+    [
+     0,
+     7,
+     11
+    ],
+    [
+     0,
+     8,
+     10
+    ],
+    [
+     0,
+     10,
+     12
+    ],
+    [
+     1,
+     2,
+     5
+    ],
+    [
+     1,
+     3,
+     4
+    ],
+    [
+     1,
+     3,
+     6
+    ],
+    [
+     1,
+     3,
+     9
+    ],
+    [
+     1,
+     4,
+     11
+    ],
+    [
+     1,
+     5,
+     10
+    ],
+    [
+     1,
+     5,
+     12
+    ],
+    [
+     1,
+     6,
+     7
+    ],
+    [
+     1,
+     6,
+     10
+    ],
+    [
+     1,
+     6,
+     11
+    ],
+    [
+     1,
+     7,
+     8
+    ],
+    [
+     1,
+     8,
+     12
+    ],
+    [
+     1,
+     9,
+     11
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     3,
+     11
+    ],
+    [
+     2,
+     4,
+     12
+    ],
+    [
+     2,
+     5,
+     6
+    ],
+    [
+     2,
+     5,
+     7
+    ],
+    [
+     2,
+     5,
+     11
+    ],
+    [
+     2,
+     6,
+     12
+    ],
+    [
+     2,
+     7,
+     8
+    ],
+    [
+     2,
+     7,
+     10
+    ],
+    [
+     2,
+     8,
+     9
+    ],
+    [
+     2,
+     9,
+     11
+    ],
+    [
+     3,
+     5,
+     10
+    ],
+    [
+     3,
+     6,
+     8
+    ],
+    [
+     3,
+     7,
+     9
+    ],
+    [
+     3,
+     7,
+     12
+    ],
+    [
+     3,
+     8,
+     9
+    ],
+    [
+     3,
+     8,
+     11
+    ],
+    [
+     3,
+     9,
+     10
+    ],
+    [
+     3,
+     11,
+     12
+    ],
+    [
+     4,
+     5,
+     9
+    ],
+    [
+     4,
+     5,
+     10
+    ],
+    [
+     4,
+     5,
+     11
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     4,
+     7,
+     9
+    ],
+    [
+     4,
+     7,
+     11
+    ],
+    [
+     4,
+     8,
+     11
+    ],
+    [
+     4,
+     8,
+     12
+    ],
+    [
+     4,
+     10,
+     12
+    ],
+    [
+     5,
+     6,
+     9
+    ],
+    [
+     5,
+     7,
+     12
+    ],
+    [
+     5,
+     8,
+     9
+    ],
+    [
+     6,
+     7,
+     12
+    ],
+    [
+     6,
+     8,
+     10
+    ],
+    [
+     6,
+     9,
+     10
+    ],
+    [
+     7,
+     10,
+     11
+    ],
+    [
+     8,
+     9,
+     12
+    ],
+    [
+     8,
+     10,
+     11
+    ],
+    [
+     9,
+     11,
+     12
+    ]
+   ],
+   "summary": {
+    "avg_path": 66.0,
+    "max_path": 66,
+    "min_path": 66,
+    "max_possible": 66,
+    "path_hist": {
+     "66": 220
+    },
+    "torsion": 31,
+    "ridge_degree_hist": {
+     "2": 42,
+     "3": 30,
+     "4": 6
+    },
+    "vertex_degrees": [
+     15,
+     15,
+     15,
+     16,
+     15,
+     16,
+     15,
+     15,
+     15,
+     16,
+     14,
+     17,
+     14
+    ],
+    "face_usage_hist": {
+     "220": 66
+    },
+    "hamiltonian_fraction": 1.0,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 1,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 4,
+      "shape": "B4"
+     },
+     {
+      "vertex": 2,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 4,
+      "shape": "B4"
+     },
+     {
+      "vertex": 3,
+      "edges": 16,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 4,
+      "shape": "B5"
+     },
+     {
+      "vertex": 4,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 4,
+      "shape": "B4"
+     },
+     {
+      "vertex": 5,
+      "edges": 16,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 4,
+      "shape": "B5"
+     },
+     {
+      "vertex": 6,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 4,
+      "shape": "B4"
+     },
+     {
+      "vertex": 7,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 8,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 4,
+      "shape": "B4"
+     },
+     {
+      "vertex": 9,
+      "edges": 16,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 4,
+      "shape": "B5"
+     },
+     {
+      "vertex": 10,
+      "edges": 14,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     },
+     {
+      "vertex": 11,
+      "edges": 17,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 6,
+      "max_degree": 4,
+      "shape": "B6"
+     },
+     {
+      "vertex": 12,
+      "edges": 14,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     }
+    ],
+    "link_types": {
+     "B4": 7,
+     "B5": 3,
+     "B3": 2,
+     "B6": 1
+    }
+   },
+   "invariant_key": "[13, 2, 31, {\"66\": 220}, {\"2\": 42, \"3\": 30, \"4\": 6}, [14, 14, 15, 15, 15, 15, 15, 15, 15, 16, 16, 16, 17], {\"B3\": 2, \"B4\": 7, \"B5\": 3, \"B6\": 1}]"
+  },
+  {
+   "id": "d2_n10_002",
+   "n": 10,
+   "d": 2,
+   "label": "anneal totally Hamiltonian",
+   "tags": [
+    "anneal"
+   ],
+   "sources": [
+    "tableau_anneal seed=2"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     1,
+     6
+    ],
+    [
+     0,
+     2,
+     6
+    ],
+    [
+     0,
+     2,
+     7
+    ],
+    [
+     0,
+     3,
+     6
+    ],
+    [
+     0,
+     3,
+     9
+    ],
+    [
+     0,
+     4,
+     7
+    ],
+    [
+     0,
+     5,
+     9
+    ],
+    [
+     0,
+     6,
+     8
+    ],
+    [
+     0,
+     7,
+     8
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     2,
+     7
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     1,
+     3,
+     7
+    ],
+    [
+     1,
+     4,
+     9
+    ],
+    [
+     1,
+     5,
+     8
+    ],
+    [
+     1,
+     6,
+     7
+    ],
+    [
+     1,
+     8,
+     9
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     3,
+     5
+    ],
+    [
+     2,
+     4,
+     8
+    ],
+    [
+     2,
+     5,
+     8
+    ],
+    [
+     2,
+     6,
+     9
+    ],
+    [
+     2,
+     8,
+     9
+    ],
+    [
+     3,
+     4,
+     9
+    ],
+    [
+     3,
+     5,
+     6
+    ],
+    [
+     3,
+     7,
+     8
+    ],
+    [
+     3,
+     8,
+     9
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     5,
+     7
+    ],
+    [
+     4,
+     6,
+     8
+    ],
+    [
+     4,
+     7,
+     9
+    ],
+    [
+     5,
+     6,
+     9
+    ],
+    [
+     5,
+     7,
+     8
+    ],
+    [
+     6,
+     7,
+     9
+    ]
+   ],
+   "summary": {
+    "avg_path": 36.0,
+    "max_path": 36,
+    "min_path": 36,
+    "max_possible": 36,
+    "path_hist": {
+     "36": 84
+    },
+    "torsion": 19,
+    "ridge_degree_hist": {
+     "2": 28,
+     "3": 16,
+     "4": 1
+    },
+    "vertex_degrees": [
+     11,
+     11,
+     10,
+     10,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11
+    ],
+    "face_usage_hist": {
+     "84": 36
+    },
+    "hamiltonian_fraction": 1.0,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 4,
+      "shape": "B3"
+     },
+     {
+      "vertex": 1,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     },
+     {
+      "vertex": 2,
+      "edges": 10,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 3,
+      "edges": 10,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 2,
+      "max_degree": 3,
+      "shape": "B2"
+     },
+     {
+      "vertex": 4,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     },
+     {
+      "vertex": 5,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     },
+     {
+      "vertex": 6,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 4,
+      "shape": "B3"
+     },
+     {
+      "vertex": 7,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     },
+     {
+      "vertex": 8,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     },
+     {
+      "vertex": 9,
+      "edges": 11,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 3,
+      "max_degree": 3,
+      "shape": "B3"
+     }
+    ],
+    "link_types": {
+     "B3": 8,
+     "B2": 2
+    }
+   },
+   "invariant_key": "[10, 2, 19, {\"36\": 84}, {\"2\": 28, \"3\": 16, \"4\": 1}, [10, 10, 11, 11, 11, 11, 11, 11, 11, 11], {\"B2\": 2, \"B3\": 8}]"
+  },
+  {
+   "id": "d2_n13_002",
+   "n": 13,
+   "d": 2,
+   "label": "sum complex A=(0, 1, 2)",
+   "tags": [
+    "sum-complex"
+   ],
+   "sources": [
+    "Linial-Meshulam-Rosenthal"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     12
+    ],
+    [
+     0,
+     2,
+     11
+    ],
+    [
+     0,
+     2,
+     12
+    ],
+    [
+     0,
+     3,
+     10
+    ],
+    [
+     0,
+     3,
+     11
+    ],
+    [
+     0,
+     3,
+     12
+    ],
+    [
+     0,
+     4,
+     9
+    ],
+    [
+     0,
+     4,
+     10
+    ],
+    [
+     0,
+     4,
+     11
+    ],
+    [
+     0,
+     5,
+     8
+    ],
+    [
+     0,
+     5,
+     9
+    ],
+    [
+     0,
+     5,
+     10
+    ],
+    [
+     0,
+     6,
+     7
+    ],
+    [
+     0,
+     6,
+     8
+    ],
+    [
+     0,
+     6,
+     9
+    ],
+    [
+     0,
+     7,
+     8
+    ],
+    [
+     1,
+     2,
+     10
+    ],
+    [
+     1,
+     2,
+     11
+    ],
+    [
+     1,
+     2,
+     12
+    ],
+    [
+     1,
+     3,
+     9
+    ],
+    [
+     1,
+     3,
+     10
+    ],
+    [
+     1,
+     3,
+     11
+    ],
+    [
+     1,
+     4,
+     8
+    ],
+    [
+     1,
+     4,
+     9
+    ],
+    [
+     1,
+     4,
+     10
+    ],
+    [
+     1,
+     5,
+     7
+    ],
+    [
+     1,
+     5,
+     8
+    ],
+    [
+     1,
+     5,
+     9
+    ],
+    [
+     1,
+     6,
+     7
+    ],
+    [
+     1,
+     6,
+     8
+    ],
+    [
+     2,
+     3,
+     8
+    ],
+    [
+     2,
+     3,
+     9
+    ],
+    [
+     2,
+     3,
+     10
+    ],
+    [
+     2,
+     4,
+     7
+    ],
+    [
+     2,
+     4,
+     8
+    ],
+    [
+     2,
+     4,
+     9
+    ],
+    [
+     2,
+     5,
+     6
+    ],
+    [
+     2,
+     5,
+     7
+    ],
+    [
+     2,
+     5,
+     8
+    ],
+    [
+     2,
+     6,
+     7
+    ],
+    [
+     3,
+     4,
+     6
+    ],
+    [
+     3,
+     4,
+     7
+    ],
+    [
+     3,
+     4,
+     8
+    ],
+    [
+     3,
+     5,
+     6
+    ],
+    [
+     3,
+     5,
+     7
+    ],
+    [
+     3,
+     11,
+     12
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     10,
+     12
+    ],
+    [
+     4,
+     11,
+     12
+    ],
+    [
+     5,
+     9,
+     12
+    ],
+    [
+     5,
+     10,
+     11
+    ],
+    [
+     5,
+     10,
+     12
+    ],
+    [
+     5,
+     11,
+     12
+    ],
+    [
+     6,
+     8,
+     12
+    ],
+    [
+     6,
+     9,
+     11
+    ],
+    [
+     6,
+     9,
+     12
+    ],
+    [
+     6,
+     10,
+     11
+    ],
+    [
+     6,
+     10,
+     12
+    ],
+    [
+     7,
+     8,
+     11
+    ],
+    [
+     7,
+     8,
+     12
+    ],
+    [
+     7,
+     9,
+     10
+    ],
+    [
+     7,
+     9,
+     11
+    ],
+    [
+     7,
+     9,
+     12
+    ],
+    [
+     7,
+     10,
+     11
+    ],
+    [
+     8,
+     9,
+     10
+    ],
+    [
+     8,
+     9,
+     11
+    ]
+   ],
+   "summary": {
+    "avg_path": 15.6,
+    "max_path": 45,
+    "min_path": 3,
+    "max_possible": 66,
+    "path_hist": {
+     "3": 10,
+     "5": 18,
+     "7": 40,
+     "9": 14,
+     "11": 12,
+     "12": 2,
+     "13": 10,
+     "14": 18,
+     "15": 8,
+     "16": 10,
+     "17": 6,
+     "19": 8,
+     "21": 18,
+     "24": 2,
+     "26": 10,
+     "28": 10,
+     "29": 2,
+     "31": 2,
+     "33": 4,
+     "34": 4,
+     "36": 2,
+     "39": 6,
+     "42": 2,
+     "45": 2
+    },
+    "torsion": 1,
+    "ridge_degree_hist": {
+     "1": 3,
+     "2": 30,
+     "3": 45
+    },
+    "vertex_degrees": [
+     16,
+     15,
+     15,
+     15,
+     15,
+     16,
+     15,
+     15,
+     15,
+     16,
+     15,
+     15,
+     15
+    ],
+    "face_usage_hist": {
+     "10": 3,
+     "19": 4,
+     "26": 4,
+     "28": 2,
+     "31": 4,
+     "34": 4,
+     "35": 4,
+     "42": 2,
+     "47": 4,
+     "52": 3,
+     "55": 4,
+     "58": 2,
+     "59": 4,
+     "60": 1,
+     "62": 2,
+     "70": 2,
+     "71": 4,
+     "74": 2,
+     "79": 2,
+     "82": 2,
+     "88": 2,
+     "90": 1,
+     "102": 2,
+     "106": 1,
+     "112": 1
+    },
+    "hamiltonian_fraction": 0.0,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 16,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 3,
+      "shape": "B5L1"
+     },
+     {
+      "vertex": 1,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     },
+     {
+      "vertex": 2,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 3,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 4,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     },
+     {
+      "vertex": 5,
+      "edges": 16,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 3,
+      "shape": "B5L1"
+     },
+     {
+      "vertex": 6,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 7,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 8,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     },
+     {
+      "vertex": 9,
+      "edges": 16,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 3,
+      "shape": "B5"
+     },
+     {
+      "vertex": 10,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     },
+     {
+      "vertex": 11,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 12,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     }
+    ],
+    "link_types": {
+     "B4": 6,
+     "B4L1": 4,
+     "B5L1": 2,
+     "B5": 1
+    }
+   },
+   "invariant_key": "[13, 2, 1, {\"3\": 10, \"5\": 18, \"7\": 40, \"9\": 14, \"11\": 12, \"12\": 2, \"13\": 10, \"14\": 18, \"15\": 8, \"16\": 10, \"17\": 6, \"19\": 8, \"21\": 18, \"24\": 2, \"26\": 10, \"28\": 10, \"29\": 2, \"31\": 2, \"33\": 4, \"34\": 4, \"36\": 2, \"39\": 6, \"42\": 2, \"45\": 2}, {\"1\": 3, \"2\": 30, \"3\": 45}, [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 16, 16, 16], {\"B4\": 6, \"B4L1\": 4, \"B5\": 1, \"B5L1\": 2}]"
+  },
+  {
+   "id": "d2_n13_003",
+   "n": 13,
+   "d": 2,
+   "label": "sum complex A=(0, 1, 3)",
+   "tags": [
+    "sum-complex"
+   ],
+   "sources": [
+    "Linial-Meshulam-Rosenthal"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     12
+    ],
+    [
+     0,
+     2,
+     11
+    ],
+    [
+     0,
+     2,
+     12
+    ],
+    [
+     0,
+     3,
+     10
+    ],
+    [
+     0,
+     3,
+     11
+    ],
+    [
+     0,
+     4,
+     9
+    ],
+    [
+     0,
+     4,
+     10
+    ],
+    [
+     0,
+     4,
+     12
+    ],
+    [
+     0,
+     5,
+     8
+    ],
+    [
+     0,
+     5,
+     9
+    ],
+    [
+     0,
+     5,
+     11
+    ],
+    [
+     0,
+     6,
+     7
+    ],
+    [
+     0,
+     6,
+     8
+    ],
+    [
+     0,
+     6,
+     10
+    ],
+    [
+     0,
+     7,
+     9
+    ],
+    [
+     1,
+     2,
+     10
+    ],
+    [
+     1,
+     2,
+     11
+    ],
+    [
+     1,
+     3,
+     9
+    ],
+    [
+     1,
+     3,
+     10
+    ],
+    [
+     1,
+     3,
+     12
+    ],
+    [
+     1,
+     4,
+     8
+    ],
+    [
+     1,
+     4,
+     9
+    ],
+    [
+     1,
+     4,
+     11
+    ],
+    [
+     1,
+     5,
+     7
+    ],
+    [
+     1,
+     5,
+     8
+    ],
+    [
+     1,
+     5,
+     10
+    ],
+    [
+     1,
+     6,
+     7
+    ],
+    [
+     1,
+     6,
+     9
+    ],
+    [
+     1,
+     7,
+     8
+    ],
+    [
+     2,
+     3,
+     8
+    ],
+    [
+     2,
+     3,
+     9
+    ],
+    [
+     2,
+     3,
+     11
+    ],
+    [
+     2,
+     4,
+     7
+    ],
+    [
+     2,
+     4,
+     8
+    ],
+    [
+     2,
+     4,
+     10
+    ],
+    [
+     2,
+     5,
+     6
+    ],
+    [
+     2,
+     5,
+     7
+    ],
+    [
+     2,
+     5,
+     9
+    ],
+    [
+     2,
+     6,
+     8
+    ],
+    [
+     3,
+     4,
+     6
+    ],
+    [
+     3,
+     4,
+     7
+    ],
+    [
+     3,
+     4,
+     9
+    ],
+    [
+     3,
+     5,
+     6
+    ],
+    [
+     3,
+     5,
+     8
+    ],
+    [
+     3,
+     6,
+     7
+    ],
+    [
+     3,
+     11,
+     12
+    ],
+    [
+     4,
+     5,
+     7
+    ],
+    [
+     4,
+     10,
+     12
+    ],
+    [
+     4,
+     11,
+     12
+    ],
+    [
+     5,
+     9,
+     12
+    ],
+    [
+     5,
+     10,
+     11
+    ],
+    [
+     5,
+     10,
+     12
+    ],
+    [
+     6,
+     8,
+     12
+    ],
+    [
+     6,
+     9,
+     11
+    ],
+    [
+     6,
+     9,
+     12
+    ],
+    [
+     6,
+     10,
+     11
+    ],
+    [
+     6,
+     11,
+     12
+    ],
+    [
+     7,
+     8,
+     11
+    ],
+    [
+     7,
+     8,
+     12
+    ],
+    [
+     7,
+     9,
+     10
+    ],
+    [
+     7,
+     9,
+     11
+    ],
+    [
+     7,
+     10,
+     12
+    ],
+    [
+     8,
+     9,
+     10
+    ],
+    [
+     8,
+     9,
+     12
+    ],
+    [
+     8,
+     10,
+     11
+    ]
+   ],
+   "summary": {
+    "avg_path": 60.39545454545455,
+    "max_path": 65,
+    "min_path": 3,
+    "max_possible": 66,
+    "path_hist": {
+     "3": 10,
+     "63": 184,
+     "64": 25,
+     "65": 1
+    },
+    "torsion": 159,
+    "ridge_degree_hist": {
+     "1": 3,
+     "2": 30,
+     "3": 45
+    },
+    "vertex_degrees": [
+     16,
+     16,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     16,
+     15,
+     15,
+     15
+    ],
+    "face_usage_hist": {
+     "10": 3,
+     "210": 39,
+     "211": 21,
+     "212": 3
+    },
+    "hamiltonian_fraction": 0.0,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 16,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 3,
+      "shape": "B5"
+     },
+     {
+      "vertex": 1,
+      "edges": 16,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 3,
+      "shape": "B5"
+     },
+     {
+      "vertex": 2,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     },
+     {
+      "vertex": 3,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 4,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L2"
+     },
+     {
+      "vertex": 5,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     },
+     {
+      "vertex": 6,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     },
+     {
+      "vertex": 7,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 8,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 9,
+      "edges": 16,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 3,
+      "shape": "B5"
+     },
+     {
+      "vertex": 10,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 11,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 12,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     }
+    ],
+    "link_types": {
+     "B4": 5,
+     "B4L1": 4,
+     "B5": 3,
+     "B4L2": 1
+    }
+   },
+   "invariant_key": "[13, 2, 159, {\"3\": 10, \"63\": 184, \"64\": 25, \"65\": 1}, {\"1\": 3, \"2\": 30, \"3\": 45}, [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 16, 16, 16], {\"B4\": 5, \"B4L1\": 4, \"B4L2\": 1, \"B5\": 3}]"
+  },
+  {
+   "id": "d2_n13_004",
+   "n": 13,
+   "d": 2,
+   "label": "sum complex A=(0, 1, 4)",
+   "tags": [
+    "sum-complex"
+   ],
+   "sources": [
+    "Linial-Meshulam-Rosenthal"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     12
+    ],
+    [
+     0,
+     2,
+     11
+    ],
+    [
+     0,
+     2,
+     12
+    ],
+    [
+     0,
+     3,
+     10
+    ],
+    [
+     0,
+     3,
+     11
+    ],
+    [
+     0,
+     4,
+     9
+    ],
+    [
+     0,
+     4,
+     10
+    ],
+    [
+     0,
+     5,
+     8
+    ],
+    [
+     0,
+     5,
+     9
+    ],
+    [
+     0,
+     5,
+     12
+    ],
+    [
+     0,
+     6,
+     7
+    ],
+    [
+     0,
+     6,
+     8
+    ],
+    [
+     0,
+     6,
+     11
+    ],
+    [
+     0,
+     7,
+     10
+    ],
+    [
+     0,
+     8,
+     9
+    ],
+    [
+     1,
+     2,
+     10
+    ],
+    [
+     1,
+     2,
+     11
+    ],
+    [
+     1,
+     3,
+     9
+    ],
+    [
+     1,
+     3,
+     10
+    ],
+    [
+     1,
+     4,
+     8
+    ],
+    [
+     1,
+     4,
+     9
+    ],
+    [
+     1,
+     4,
+     12
+    ],
+    [
+     1,
+     5,
+     7
+    ],
+    [
+     1,
+     5,
+     8
+    ],
+    [
+     1,
+     5,
+     11
+    ],
+    [
+     1,
+     6,
+     7
+    ],
+    [
+     1,
+     6,
+     10
+    ],
+    [
+     1,
+     7,
+     9
+    ],
+    [
+     2,
+     3,
+     8
+    ],
+    [
+     2,
+     3,
+     9
+    ],
+    [
+     2,
+     3,
+     12
+    ],
+    [
+     2,
+     4,
+     7
+    ],
+    [
+     2,
+     4,
+     8
+    ],
+    [
+     2,
+     4,
+     11
+    ],
+    [
+     2,
+     5,
+     6
+    ],
+    [
+     2,
+     5,
+     7
+    ],
+    [
+     2,
+     5,
+     10
+    ],
+    [
+     2,
+     6,
+     9
+    ],
+    [
+     2,
+     7,
+     8
+    ],
+    [
+     3,
+     4,
+     6
+    ],
+    [
+     3,
+     4,
+     7
+    ],
+    [
+     3,
+     4,
+     10
+    ],
+    [
+     3,
+     5,
+     6
+    ],
+    [
+     3,
+     5,
+     9
+    ],
+    [
+     3,
+     6,
+     8
+    ],
+    [
+     3,
+     11,
+     12
+    ],
+    [
+     4,
+     5,
+     8
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     4,
+     10,
+     12
+    ],
+    [
+     4,
+     11,
+     12
+    ],
+    [
+     5,
+     9,
+     12
+    ],
+    [
+     5,
+     10,
+     11
+    ],
+    [
+     5,
+     10,
+     12
+    ],
+    [
+     6,
+     8,
+     12
+    ],
+    [
+     6,
+     9,
+     11
+    ],
+    [
+     6,
+     9,
+     12
+    ],
+    [
+     6,
+     10,
+     11
+    ],
+    [
+     7,
+     8,
+     11
+    ],
+    [
+     7,
+     8,
+     12
+    ],
+    [
+     7,
+     9,
+     10
+    ],
+    [
+     7,
+     9,
+     11
+    ],
+    [
+     7,
+     11,
+     12
+    ],
+    [
+     8,
+     9,
+     10
+    ],
+    [
+     8,
+     10,
+     12
+    ],
+    [
+     9,
+     10,
+     11
+    ]
+   ],
+   "summary": {
+    "avg_path": 51.45,
+    "max_path": 64,
+    "min_path": 3,
+    "max_possible": 66,
+    "path_hist": {
+     "3": 10,
+     "27": 5,
+     "33": 9,
+     "34": 6,
+     "36": 15,
+     "39": 3,
+     "42": 9,
+     "45": 1,
+     "56": 42,
+     "59": 45,
+     "60": 45,
+     "61": 12,
+     "62": 3,
+     "63": 12,
+     "64": 3
+    },
+    "torsion": 243,
+    "ridge_degree_hist": {
+     "1": 3,
+     "2": 30,
+     "3": 45
+    },
+    "vertex_degrees": [
+     16,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     16,
+     16,
+     15,
+     15
+    ],
+    "face_usage_hist": {
+     "10": 3,
+     "114": 6,
+     "130": 3,
+     "183": 18,
+     "188": 6,
+     "189": 15,
+     "196": 6,
+     "197": 3,
+     "198": 3,
+     "199": 3
+    },
+    "hamiltonian_fraction": 0.0,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 16,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 3,
+      "shape": "B5"
+     },
+     {
+      "vertex": 1,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 2,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 3,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     },
+     {
+      "vertex": 4,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     },
+     {
+      "vertex": 5,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     },
+     {
+      "vertex": 6,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     },
+     {
+      "vertex": 7,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     },
+     {
+      "vertex": 8,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     },
+     {
+      "vertex": 9,
+      "edges": 16,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 3,
+      "shape": "B5"
+     },
+     {
+      "vertex": 10,
+      "edges": 16,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 5,
+      "max_degree": 3,
+      "shape": "B5"
+     },
+     {
+      "vertex": 11,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L1"
+     },
+     {
+      "vertex": 12,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4"
+     }
+    ],
+    "link_types": {
+     "B4L1": 6,
+     "B4": 4,
+     "B5": 3
+    }
+   },
+   "invariant_key": "[13, 2, 243, {\"3\": 10, \"27\": 5, \"33\": 9, \"34\": 6, \"36\": 15, \"39\": 3, \"42\": 9, \"45\": 1, \"56\": 42, \"59\": 45, \"60\": 45, \"61\": 12, \"62\": 3, \"63\": 12, \"64\": 3}, {\"1\": 3, \"2\": 30, \"3\": 45}, [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 16, 16, 16], {\"B4\": 4, \"B4L1\": 6, \"B5\": 3}]"
+  },
+  {
+   "id": "d2_n13_005",
+   "n": 13,
+   "d": 2,
+   "label": "X_(2,13,2)",
+   "tags": [
+    "dahari-linial"
+   ],
+   "sources": [
+    "Dahari-Linial"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     6
+    ],
+    [
+     0,
+     1,
+     11
+    ],
+    [
+     0,
+     1,
+     12
+    ],
+    [
+     0,
+     2,
+     9
+    ],
+    [
+     0,
+     2,
+     11
+    ],
+    [
+     0,
+     2,
+     12
+    ],
+    [
+     0,
+     3,
+     5
+    ],
+    [
+     0,
+     3,
+     7
+    ],
+    [
+     0,
+     3,
+     10
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     0,
+     4,
+     9
+    ],
+    [
+     0,
+     4,
+     11
+    ],
+    [
+     0,
+     5,
+     8
+    ],
+    [
+     0,
+     6,
+     7
+    ],
+    [
+     0,
+     6,
+     10
+    ],
+    [
+     0,
+     7,
+     12
+    ],
+    [
+     0,
+     8,
+     9
+    ],
+    [
+     0,
+     8,
+     10
+    ],
+    [
+     1,
+     2,
+     5
+    ],
+    [
+     1,
+     2,
+     8
+    ],
+    [
+     1,
+     2,
+     9
+    ],
+    [
+     1,
+     3,
+     6
+    ],
+    [
+     1,
+     3,
+     8
+    ],
+    [
+     1,
+     3,
+     11
+    ],
+    [
+     1,
+     4,
+     7
+    ],
+    [
+     1,
+     5,
+     6
+    ],
+    [
+     1,
+     5,
+     10
+    ],
+    [
+     1,
+     7,
+     9
+    ],
+    [
+     1,
+     7,
+     11
+    ],
+    [
+     1,
+     8,
+     9
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     3,
+     5
+    ],
+    [
+     2,
+     3,
+     6
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     10
+    ],
+    [
+     2,
+     6,
+     9
+    ],
+    [
+     2,
+     6,
+     12
+    ],
+    [
+     2,
+     7,
+     10
+    ],
+    [
+     2,
+     10,
+     12
+    ],
+    [
+     3,
+     5,
+     9
+    ],
+    [
+     3,
+     6,
+     11
+    ],
+    [
+     3,
+     7,
+     8
+    ],
+    [
+     3,
+     7,
+     9
+    ],
+    [
+     3,
+     8,
+     12
+    ],
+    [
+     3,
+     9,
+     11
+    ],
+    [
+     4,
+     5,
+     12
+    ],
+    [
+     4,
+     6,
+     8
+    ],
+    [
+     4,
+     6,
+     10
+    ],
+    [
+     4,
+     6,
+     12
+    ],
+    [
+     4,
+     7,
+     8
+    ],
+    [
+     4,
+     7,
+     11
+    ],
+    [
+     4,
+     8,
+     10
+    ],
+    [
+     4,
+     11,
+     12
+    ],
+    [
+     5,
+     6,
+     9
+    ],
+    [
+     5,
+     6,
+     10
+    ],
+    [
+     5,
+     7,
+     9
+    ],
+    [
+     5,
+     10,
+     12
+    ],
+    [
+     5,
+     11,
+     12
+    ],
+    [
+     6,
+     9,
+     12
+    ],
+    [
+     7,
+     8,
+     12
+    ],
+    [
+     7,
+     10,
+     11
+    ],
+    [
+     7,
+     10,
+     12
+    ],
+    [
+     8,
+     9,
+     11
+    ],
+    [
+     8,
+     10,
+     11
+    ],
+    [
+     8,
+     11,
+     12
+    ],
+    [
+     9,
+     10,
+     11
+    ]
+   ],
+   "summary": {
+    "avg_path": 41.07272727272727,
+    "max_path": 50,
+    "min_path": 3,
+    "max_possible": 66,
+    "path_hist": {
+     "3": 12,
+     "5": 12,
+     "36": 40,
+     "37": 12,
+     "48": 36,
+     "49": 72,
+     "50": 36
+    },
+    "torsion": 45,
+    "ridge_degree_hist": {
+     "1": 18,
+     "3": 60
+    },
+    "vertex_degrees": [
+     18,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15
+    ],
+    "face_usage_hist": {
+     "10": 18,
+     "146": 12,
+     "196": 12,
+     "198": 24
+    },
+    "hamiltonian_fraction": 0.0,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 18,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 7,
+      "max_degree": 3,
+      "shape": "B7"
+     },
+     {
+      "vertex": 1,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L3"
+     },
+     {
+      "vertex": 2,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L3"
+     },
+     {
+      "vertex": 3,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L3"
+     },
+     {
+      "vertex": 4,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L3"
+     },
+     {
+      "vertex": 5,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L3"
+     },
+     {
+      "vertex": 6,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L3"
+     },
+     {
+      "vertex": 7,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L3"
+     },
+     {
+      "vertex": 8,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L3"
+     },
+     {
+      "vertex": 9,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L3"
+     },
+     {
+      "vertex": 10,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L3"
+     },
+     {
+      "vertex": 11,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L3"
+     },
+     {
+      "vertex": 12,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L3"
+     }
+    ],
+    "link_types": {
+     "B4L3": 12,
+     "B7": 1
+    }
+   },
+   "invariant_key": "[13, 2, 45, {\"3\": 12, \"5\": 12, \"36\": 40, \"37\": 12, \"48\": 36, \"49\": 72, \"50\": 36}, {\"1\": 18, \"3\": 60}, [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 18], {\"B4L3\": 12, \"B7\": 1}]"
+  },
+  {
+   "id": "d2_n13_006",
+   "n": 13,
+   "d": 2,
+   "label": "X_(2,13,7)",
+   "tags": [
+    "dahari-linial"
+   ],
+   "sources": [
+    "Dahari-Linial"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     6
+    ],
+    [
+     0,
+     1,
+     11
+    ],
+    [
+     0,
+     1,
+     12
+    ],
+    [
+     0,
+     2,
+     9
+    ],
+    [
+     0,
+     2,
+     11
+    ],
+    [
+     0,
+     2,
+     12
+    ],
+    [
+     0,
+     3,
+     5
+    ],
+    [
+     0,
+     3,
+     7
+    ],
+    [
+     0,
+     3,
+     10
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     0,
+     4,
+     9
+    ],
+    [
+     0,
+     4,
+     11
+    ],
+    [
+     0,
+     5,
+     8
+    ],
+    [
+     0,
+     6,
+     7
+    ],
+    [
+     0,
+     6,
+     10
+    ],
+    [
+     0,
+     7,
+     12
+    ],
+    [
+     0,
+     8,
+     9
+    ],
+    [
+     0,
+     8,
+     10
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     2,
+     7
+    ],
+    [
+     1,
+     2,
+     11
+    ],
+    [
+     1,
+     3,
+     4
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     1,
+     4,
+     10
+    ],
+    [
+     1,
+     6,
+     9
+    ],
+    [
+     1,
+     6,
+     12
+    ],
+    [
+     1,
+     7,
+     10
+    ],
+    [
+     1,
+     7,
+     12
+    ],
+    [
+     1,
+     8,
+     11
+    ],
+    [
+     1,
+     9,
+     10
+    ],
+    [
+     2,
+     3,
+     9
+    ],
+    [
+     2,
+     4,
+     8
+    ],
+    [
+     2,
+     4,
+     9
+    ],
+    [
+     2,
+     5,
+     7
+    ],
+    [
+     2,
+     5,
+     12
+    ],
+    [
+     2,
+     6,
+     8
+    ],
+    [
+     2,
+     6,
+     10
+    ],
+    [
+     2,
+     7,
+     8
+    ],
+    [
+     2,
+     11,
+     12
+    ],
+    [
+     3,
+     4,
+     8
+    ],
+    [
+     3,
+     4,
+     12
+    ],
+    [
+     3,
+     5,
+     10
+    ],
+    [
+     3,
+     6,
+     7
+    ],
+    [
+     3,
+     6,
+     8
+    ],
+    [
+     3,
+     6,
+     12
+    ],
+    [
+     3,
+     7,
+     11
+    ],
+    [
+     3,
+     8,
+     10
+    ],
+    [
+     3,
+     9,
+     12
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     5,
+     8
+    ],
+    [
+     4,
+     7,
+     12
+    ],
+    [
+     4,
+     9,
+     11
+    ],
+    [
+     4,
+     10,
+     11
+    ],
+    [
+     5,
+     6,
+     11
+    ],
+    [
+     5,
+     7,
+     10
+    ],
+    [
+     5,
+     7,
+     11
+    ],
+    [
+     5,
+     8,
+     9
+    ],
+    [
+     5,
+     9,
+     10
+    ],
+    [
+     5,
+     9,
+     11
+    ],
+    [
+     6,
+     7,
+     10
+    ],
+    [
+     6,
+     8,
+     11
+    ],
+    [
+     6,
+     11,
+     12
+    ],
+    [
+     7,
+     8,
+     9
+    ],
+    [
+     8,
+     10,
+     12
+    ],
+    [
+     9,
+     10,
+     12
+    ],
+    [
+     9,
+     11,
+     12
+    ]
+   ],
+   "summary": {
+    "avg_path": 17.78181818181818,
+    "max_path": 33,
+    "min_path": 3,
+    "max_possible": 66,
+    "path_hist": {
+     "3": 12,
+     "5": 12,
+     "7": 24,
+     "9": 12,
+     "15": 12,
+     "17": 12,
+     "19": 24,
+     "21": 36,
+     "23": 24,
+     "25": 24,
+     "27": 12,
+     "28": 12,
+     "33": 4
+    },
+    "torsion": 1,
+    "ridge_degree_hist": {
+     "1": 12,
+     "2": 12,
+     "3": 54
+    },
+    "vertex_degrees": [
+     18,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15
+    ],
+    "face_usage_hist": {
+     "10": 12,
+     "19": 12,
+     "44": 12,
+     "91": 24,
+     "142": 6
+    },
+    "hamiltonian_fraction": 0.0,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 18,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 7,
+      "max_degree": 3,
+      "shape": "B7"
+     },
+     {
+      "vertex": 1,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L2"
+     },
+     {
+      "vertex": 2,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L2"
+     },
+     {
+      "vertex": 3,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L2"
+     },
+     {
+      "vertex": 4,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L2"
+     },
+     {
+      "vertex": 5,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L2"
+     },
+     {
+      "vertex": 6,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L2"
+     },
+     {
+      "vertex": 7,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L2"
+     },
+     {
+      "vertex": 8,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L2"
+     },
+     {
+      "vertex": 9,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L2"
+     },
+     {
+      "vertex": 10,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L2"
+     },
+     {
+      "vertex": 11,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L2"
+     },
+     {
+      "vertex": 12,
+      "edges": 15,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 4,
+      "max_degree": 3,
+      "shape": "B4L2"
+     }
+    ],
+    "link_types": {
+     "B4L2": 12,
+     "B7": 1
+    }
+   },
+   "invariant_key": "[13, 2, 1, {\"3\": 12, \"5\": 12, \"7\": 24, \"9\": 12, \"15\": 12, \"17\": 12, \"19\": 24, \"21\": 36, \"23\": 24, \"25\": 24, \"27\": 12, \"28\": 12, \"33\": 4}, {\"1\": 12, \"2\": 12, \"3\": 54}, [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 18], {\"B4L2\": 12, \"B7\": 1}]"
+  },
+  {
+   "id": "d2_n10_003",
+   "n": 10,
+   "d": 2,
+   "label": "hyperstar",
+   "tags": [
+    "baseline"
+   ],
+   "sources": [
+    "construction"
+   ],
+   "created": "2026-10-21",
+   "faces": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     1,
+     6
+    ],
+    [
+     0,
+     1,
+     7
+    ],
+    [
+     0,
+     1,
+     8
+    ],
+    [
+     0,
+     1,
+     9
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     2,
+     5
+    ],
+    [
+     0,
+     2,
+     6
+    ],
+    [
+     0,
+     2,
+     7
+    ],
+    [
+     0,
+     2,
+     8
+    ],
+    [
+     0,
+     2,
+     9
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     0,
+     3,
+     5
+    ],
+    [
+     0,
+     3,
+     6
+    ],
+    [
+     0,
+     3,
+     7
+    ],
+    [
+     0,
+     3,
+     8
+    ],
+    [
+     0,
+     3,
+     9
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     0,
+     4,
+     6
+    ],
+    [
+     0,
+     4,
+     7
+    ],
+    [
+     0,
+     4,
+     8
+    ],
+    [
+     0,
+     4,
+     9
+    ],
+    [
+     0,
+     5,
+     6
+    ],
+    [
+     0,
+     5,
+     7
+    ],
+    [
+     0,
+     5,
+     8
+    ],
+    [
+     0,
+     5,
+     9
+    ],
+    [
+     0,
+     6,
+     7
+    ],
+    [
+     0,
+     6,
+     8
+    ],
+    [
+     0,
+     6,
+     9
+    ],
+    [
+     0,
+     7,
+     8
+    ],
+    [
+     0,
+     7,
+     9
+    ],
+    [
+     0,
+     8,
+     9
+    ]
+   ],
+   "summary": {
+    "avg_path": 3.0,
+    "max_path": 3,
+    "min_path": 3,
+    "max_possible": 36,
+    "path_hist": {
+     "3": 84
+    },
+    "torsion": 1,
+    "ridge_degree_hist": {
+     "1": 36,
+     "8": 9
+    },
+    "vertex_degrees": [
+     36,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8
+    ],
+    "face_usage_hist": {
+     "7": 36
+    },
+    "hamiltonian_fraction": 0.0,
+    "links": [
+     {
+      "vertex": 0,
+      "edges": 36,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 28,
+      "max_degree": 8,
+      "shape": "B28"
+     },
+     {
+      "vertex": 1,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 0,
+      "max_degree": 8,
+      "shape": "B0L8"
+     },
+     {
+      "vertex": 2,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 0,
+      "max_degree": 8,
+      "shape": "B0L8"
+     },
+     {
+      "vertex": 3,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 0,
+      "max_degree": 8,
+      "shape": "B0L8"
+     },
+     {
+      "vertex": 4,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 0,
+      "max_degree": 8,
+      "shape": "B0L8"
+     },
+     {
+      "vertex": 5,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 0,
+      "max_degree": 8,
+      "shape": "B0L8"
+     },
+     {
+      "vertex": 6,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 0,
+      "max_degree": 8,
+      "shape": "B0L8"
+     },
+     {
+      "vertex": 7,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 0,
+      "max_degree": 8,
+      "shape": "B0L8"
+     },
+     {
+      "vertex": 8,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 0,
+      "max_degree": 8,
+      "shape": "B0L8"
+     },
+     {
+      "vertex": 9,
+      "edges": 8,
+      "components": 1,
+      "isolated": 0,
+      "cycle_rank": 0,
+      "max_degree": 8,
+      "shape": "B0L8"
+     }
+    ],
+    "link_types": {
+     "B0L8": 9,
+     "B28": 1
+    }
+   },
+   "invariant_key": "[10, 2, 1, {\"3\": 84}, {\"1\": 36, \"8\": 9}, [8, 8, 8, 8, 8, 8, 8, 8, 8, 36], {\"B0L8\": 9, \"B28\": 1}]"
+  }
+ ]
+}

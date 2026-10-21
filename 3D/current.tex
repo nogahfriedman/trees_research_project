@@ -1,0 +1,158 @@
+%% LyX 2.4.2.1 created this file.  For more info, see https://www.lyx.org/.
+%% Do not edit unless you really know what you are doing.
+\documentclass[english]{article}
+\usepackage[T1]{fontenc}
+\usepackage[latin9]{inputenc}
+\usepackage{float}
+\usepackage{amstext}
+\usepackage{amssymb}
+
+\makeatletter
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% LyX specific LaTeX commands.
+%% Binom macro for standard LaTeX users
+\newcommand{\binom}[2]{{#1 \choose #2}}
+
+%% Because html converters don't know tabularnewline
+\providecommand{\tabularnewline}{\\}
+
+\makeatother
+
+\usepackage{babel}
+\begin{document}
+\title{Search for Optimal 2D Hypertrees in Complete Simplicial Complexes}
+\maketitle
+
+\section{Introduction and Mathematical Framework}
+
+This document summarizes the study of optimal 2-dimensional hypertrees
+in the complete 2-dimensional simplicial complex of $K_{n}$. A 2-dimensional
+simplicial complex is defined by a set of vertices $V$, a set of
+edges $E=\binom{V}{2}$, and a set of faces $F=\binom{V}{3}$.
+
+The primary object of study is the 2-dimensional boundary matrix $\partial_{2}:C_{2}\to C_{1}$
+over the field of real numbers $\mathbb{R}$. The boundary matrix
+maps each face (2-simplex) to its boundary edges (1-simplices). Specifically,
+for a face $[i,j,k]$ with $i<j<k$, its boundary is defined as:
+
+\[
+\partial_{2}([i,j,k])=[j,k]-[i,k]+[i,j]
+\]
+
+The rows of $\partial_{2}$ correspond to the edges in $E$, and the
+columns correspond to the faces in $F$. Thus, $\partial_{2}$ has
+size $\binom{n}{2}\times\binom{n}{3}$, where each column has exactly
+3 non-zero entries (two $+1$s and one $-1$).
+
+A \textbf{hypertree} (or 2-dimensional spanning tree) is a maximal
+linearly independent set of columns in the boundary matrix $\partial_{2}$.
+These columns form a basis $B$ of the column space. The rank of $\partial_{2}$,
+denoted by $r$, is equal to the size of any such basis $B$. Over
+the field $\mathbb{R}$, the rank of the 2-dimensional boundary matrix
+for a complete simplicial complex on $n$ vertices is given by:
+
+\[
+r=\binom{n}{2}-n+1
+\]
+
+
+\section{Optimization Objective}
+
+Let $B$ be a basis of the boundary matrix $\partial_{2}$, and let
+$G$ be the submatrix consisting of the remaining non-basic columns
+(representing faces not in the hypertree). For any non-basic face
+$f\notin B$, there is a unique linear combination of basic columns
+that equals $f$. This combination defines a unique cycle $C(f,B)$
+(also called the \textbf{fundamental cycle} of $f$ relative to $B$)
+containing $f$ and a subset of faces from $B$:
+
+\[
+C(f,B)=\{f\}\cup\{b\in B\mid(B^{-1}f)_{b}\neq0\}
+\]
+
+The size of this fundamental cycle is:
+
+\[
+|C(f,B)|=1+\text{nnz}(B^{-1}f)
+\]
+
+where $\text{nnz}$ denotes the number of non-zero elements in the
+coordinate vector. Our goal is to find a basis $B$ that maximizes
+the \textbf{average cycle size} over all non-basic columns:
+
+\[
+\text{AvgCycleSize}(B)=\frac{1}{N_{nb}}\sum_{f\in G}|C(f,B)|=\frac{\text{nnz}(B^{-1}G)+N_{nb}}{N_{nb}}
+\]
+
+where $N_{nb}=\binom{n}{3}-r$ is the number of non-basic faces.
+
+\section{Algorithmic Approach}
+
+Finding the optimal hypertree by exhaustively checking all bases is
+computationally infeasible due to the sheer number of possible bases.
+Uniform random sampling also suffers from a very high rejection rate
+because randomly chosen face combinations are rarely linearly independent.
+To address this, we implement the following techniques:
+\begin{itemize}
+\item \textbf{Matroid Random Walk (Basis Exchange):} We perform a random
+walk on the basis exchange graph of the cycle matroid. At each step,
+we propose to swap out one column $b_{j}\in B$ and swap in a non-basic
+column $c\in G$. This chain is rapidly mixing (Feder \& Mihail, 1992),
+leading to an approximately uniform distribution over all bases after
+a short warm-up (burn-in) period.
+\item \textbf{Incremental Rank Check:} The proposed swap preserves the full
+rank of the basis if and only if the incoming column $c$ is not in
+the span of the remaining basis columns. We can check this efficiently
+using a single triangular solve. If we write $B=QR$, we compute the
+coordinates of $c$ in the basis as $x=R^{-1}Q^{T}c$. The swap is
+valid if and only if the coordinate corresponding to the removed column
+$b_{j}$ is non-zero, i.e., $|x_{j}|>\epsilon$.
+\item \textbf{Incremental QR Maintenance:} When a swap is accepted, we update
+the basis matrix $B$ and its QR factorization. For large matrices,
+we can use rank-1 QR updates via Givens rotations.
+\item \textbf{Parallel Multi-Chain Search:} We launch multiple independent
+Markov chains in parallel (each with a different random seed) across
+CPU cores. Each chain records its maximum score and best bases, which
+are aggregated at the end.
+\end{itemize}
+
+\section{Experimental Results}
+
+Below are the experimental results obtained from running the parallel
+matroid walk algorithm for different vertex counts $n$:
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline 
+\textbf{Vertices ($n$)}  & \textbf{Basis Size (Rank)}  & \textbf{Max Avg Cycle Size}  & \textbf{Isomorphic Best Bases} \tabularnewline
+\hline 
+\hline 
+4  & 3  & 4.0000  & 4 \tabularnewline
+\hline 
+5  & 6  & 5.0000  & 60 \tabularnewline
+\hline 
+6  & 10  & 11.0000  & 12 \tabularnewline
+\hline 
+7  & 15  & 13.1500  & 840 \tabularnewline
+\hline 
+8  & 21  & 20.5143  & 40,320 \tabularnewline
+\hline 
+9  & 28  & 26.1250  & N/A \tabularnewline
+\hline 
+\end{tabular}
+\par\end{center}
+
+An example of one of the optimal bases (represented by its faces)
+for $n=5$ is:
+\begin{center}
+\[
+B_{5}=\{(0,1,2),(0,1,3),(0,1,4),(0,2,3),(1,2,4),(2,3,4)\}
+\]
+\par\end{center}
+
+For $n=6$, one of the optimal bases is:
+\begin{center}
+\[
+B_{6}=\{(0,1,2),(0,1,3),(0,2,4),(0,3,5),(0,4,5),(1,2,5),(1,3,4),(1,4,5),(2,3,4),(2,3,5)\}
+\]
+\par\end{center}
+\end{document}

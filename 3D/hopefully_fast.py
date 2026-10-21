@@ -22,6 +22,13 @@ from scipy.sparse import lil_matrix, csc_matrix
 import multiprocessing as mp
 from typing import Optional
 
+from results_manager import (
+    get_best_result,
+    get_best_basis_indices,
+    check_and_update_result,
+    print_summary_table
+)
+
 SECRET_SEED = 42
 BEST_KNOWN_BASIS = [1, 5, 6, 8, 15, 16, 17, 18, 22, 23, 26, 28, 33, 35, 38, 41, 42, 44, 46, 50, 51]
 #                  [1, 4, 7, 10, 12, 15, 18, 20, 22, 23, 29, 31, 34, 38, 39, 43, 44, 46, 47, 53, 54]
@@ -71,16 +78,24 @@ def find_initial_basis(M: np.ndarray) -> list[int]:
 
 
 
-def find_random_initial_basis(M: np.ndarray, rank: int) -> list[int]:
+def find_random_initial_basis(
+    M: np.ndarray,
+    rank: Optional[int] = None,
+    rng: Optional[np.random.Generator] = None
+) -> list[int]:
     """
-    Randomly sample columns until we get a full-rank set.
-    This is a fallback if pivoted QR fails (should be rare for small n).
+    Find a random maximal linearly independent set of columns via column-weighted pivoted QR.
+    Assigns random positive weights to columns so pivoted QR explores diverse matroid bases
+    with 100% full-rank guarantee and ZERO rejection sampling.
     """
-    n_cols = M.shape[1]
-    while True:
-        candidate = sorted(random.sample(range(n_cols), rank))
-        if np.linalg.matrix_rank(M[:, candidate]) == rank:
-            return candidate    
+    if rng is None:
+        rng = np.random.default_rng()
+    weights = rng.exponential(scale=1.0, size=M.shape[1])
+    _, _, pivot = qr(M * weights, pivoting=True)
+    if rank is None:
+        rank = np.linalg.matrix_rank(M)
+    return sorted(pivot[:rank].tolist())
+
 # ─────────────────────────────────────────────────────────────────────────────
 # 3. Score computation: count nonzeros in B⁻¹ N
 # ─────────────────────────────────────────────────────────────────────────────
@@ -118,19 +133,20 @@ def matroid_walk_worker(args):
     Worker function for one independent random walk.
     Runs `trials` steps of basis exchange, returns (max_score, best_bases).
     """
-    (M, rank, n_cols, trials, seed, warmup, kind) = args
+    (M, rank, n_cols, trials, seed, warmup, kind, saved_basis) = args
     rng = random.Random(seed)
     np_rng = np.random.default_rng(seed)
 
     all_cols = set(range(n_cols))
 
-    # Start from an initial valid basis (column-pivoted QR)
+    # Start from an initial valid basis (column-pivoted QR or saved best basis)
     if kind == "defuolt":
         basis_list = find_initial_basis(M)
     elif kind == "random":
-        if seed == SECRET_SEED:
-            basis_list = BEST_KNOWN_BASIS
-        basis_list = find_random_initial_basis(M, rank)
+        if seed == SECRET_SEED and saved_basis is not None and len(saved_basis) == rank and max(saved_basis) < n_cols:
+            basis_list = list(saved_basis)
+        else:
+            basis_list = find_random_initial_basis(M, rank=rank, rng=np_rng)
     basis_set  = set(basis_list)
     non_basis  = sorted(all_cols - basis_set)
 
@@ -296,8 +312,16 @@ def stochastic_find_largest_avg_cycle_size_fast(
           f"non-basic columns={n_non_basic}")
     print(f"Building matrix: {time.time()-t0:.2f}s")
 
+    saved_best_indices = get_best_basis_indices(n)
+    if saved_best_indices is not None and len(saved_best_indices) == rank:
+        saved_rec = get_best_result(n)
+        saved_avg = saved_rec.get("max_avg", 0.0) if saved_rec else 0.0
+        print(f"Loaded existing best basis for n={n} (current record avg: {saved_avg:.6f})")
+    else:
+        saved_best_indices = None
+
     worker_args = [
-        (M, rank, n_cols, trials_per_worker, seed + i, warmup, kind)
+        (M, rank, n_cols, trials_per_worker, seed + i, warmup, kind, saved_best_indices)
         for i in range(n_processes)
     ]
 
@@ -324,19 +348,32 @@ def stochastic_find_largest_avg_cycle_size_fast(
     max_avg = (global_max + n_non_basic) / n_non_basic
     elapsed = time.time() - t1
 
-    print(f"\n{'─'*60}")
+    print(f"\n{'-'*60}")
     print(f"WALK SUMMARY")
-    print(f"{'─'*60}")
+    print(f"{'-'*60}")
     print(f"n                : {n}")
     print(f"Total time       : {elapsed:.2f}s  ({trials/elapsed:,.0f} steps/s)")
     print(f"Max score        : {global_max}")
     print(f"Max avg cycle    : {max_avg:.6f}")
     print(f"Best bases found : {len(global_best)}")
-    print(f"{'─'*60}")
+    print(f"{'-'*60}")
 
     for b in global_best:
         readable = [faces[c] for c in b]
         print(f"  Basis (faces): {readable}")
+
+    # Check and update persistent records automatically if new best or ties found
+    readable_bases = [[faces[c] for c in b] for b in global_best]
+    indices_bases = [list(b) for b in global_best]
+    check_and_update_result(
+        n=n,
+        max_score=global_max,
+        max_avg=max_avg,
+        best_bases_faces=readable_bases,
+        best_bases_indices=indices_bases,
+        trials=trials,
+        auto_visualize=True
+    )
 
     return global_max, global_best, max_avg
 
@@ -414,17 +451,26 @@ def benchmark(n: int = 6, trials: int = 10_000, kind: Optional[str] = "defuolt")
 
 if __name__ == "__main__":
     t_tic = time.time()
-    n = 9
-    trials = 1_000_000
-    repeat = 5
+    n = 10
+    trials = 100_000_000
+    repeat = 1
+
+    # Show saved benchmark table and target
+    print_summary_table()
+    saved_rec = get_best_result(n)
+    if saved_rec:
+        print(f"--> Target to beat for n={n}: Max Avg Cycle = {saved_rec['max_avg']:.6f} (Score = {saved_rec.get('max_score', 0)})")
+    else:
+        print(f"--> No previous record found for n={n}. First run will establish the baseline.")
+
     print("\n" + "="*55)
     print(f"FULL RUN  n={n}, {trials} trials repeats {repeat} times")
     print("="*55)
     best_score, best_bases, max_avg = 0, None, 0.0
     for _ in range(repeat):
-        print(f"\n{'─'*60}")
+        print(f"\n{'-'*60}")
         print(f"RUN {_+1}/{repeat}")
-        print(f"{'─'*60}")
+        print(f"{'-'*60}")
         n_best_score, n_best_bases, n_max_avg =stochastic_find_largest_avg_cycle_size_fast(
             n=n,
             trials=trials,
@@ -436,13 +482,13 @@ if __name__ == "__main__":
         if n_best_score > best_score:
             best_score, best_bases, max_avg = n_best_score, n_best_bases, n_max_avg
     t_toc = time.time()
-    print(f"\n{'─'*60}")
+    print(f"\n{'-'*60}")
     print(f"full WALK SUMMARY")
-    print(f"{'─'*60}")
+    print(f"{'-'*60}")
     print(f"n                : {n}")
     print(f"reapets          : {repeat}")
     print(f"Total time       : {t_toc-t_tic:.2f}s")
     print(f"Max score        : {best_score}")
     print(f"Max avg cycle    : {max_avg:.6f}")
     print(f"Best bases found : {best_bases}")
-    print(f"{'─'*60}")
+    print(f"{'-'*60}")
