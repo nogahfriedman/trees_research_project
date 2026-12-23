@@ -6,7 +6,7 @@ The largest possible path length is r = C(n-1, 2).
 | n | largest average path | maximum r | status |
 |---|---|---|---|
 | 8 | 19.60 | 21 | proved (computer-assisted), unique up to relabelling |
-| 14-35, 40 | r | r | optimal: every path uses all faces |
+| 9-35, 40 | r | r | optimal: every path uses all faces (n = 10-13 found in October) |
 
 These scripts and notes were produced by Claude in a chat with Nogah on 2026-12-23.
 
@@ -14,9 +14,11 @@ These scripts and notes were produced by Claude in a chat with Nogah on 2026-12-
 | file | what it does |
 |---|---|
 | `hypertrees_n14_to_n40.csv` | 46 optimal hypertrees: faces, torsion, edge degrees |
+| `hypertree_n9.csv` | an optimal hypertree for n = 9 |
 | `n8_top_classes.csv` | the 5 best hypertrees for n = 8 |
 | `climb_search.cpp` | the search for large n: climb torsion, then remove zeros |
 | `exhaustive_n8.cpp`, `run_exhaustive.py` | the n = 8 proof |
+| `add_to_best_results.py` | added these records to `../best_results.json` (n = 8-35, 40) |
 | `verify.py` | independent exact check of any CSV of hypertrees |
 | `crosscheck_n7.cpp`, `crosscheck_n8.cpp` | plain counts without the shortcut used in the proof |
 | `analyze_patterns.py` | the statistics quoted in the notes |
